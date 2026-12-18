@@ -65,6 +65,7 @@ This work is proprietary. I do not publish its code or internals here.
 |---|---|
 | [simple-query-builder](https://github.com/abhimarshal1/simple-query-builder) | Config-driven React query builder that turns readable conditions into structured query strings. [Live demo](https://simple-query-builder-abhishek.netlify.app/) |
 | [token-dashboard](https://github.com/abhimarshal1/token-dashboard) | Next.js and viem dashboard of ERC-20 transfer logs, holders and minters, with Cypress end-to-end tests. [Live](https://token-dashboard-one.vercel.app) |
+| [yn-token-dashboard](https://github.com/abhimarshal1/yn-token-dashboard) | Next.js dApp using wagmi v2 and TanStack Query to read an ynETH token on Holesky, with a deposit form. [Live](https://yn-token-dashbaord.vercel.app) |
 | [cloudflare-web3-gateway](https://github.com/abhimarshal1/cloudflare-web3-gateway) | GitHub Action that creates or updates a DNSLink record on Cloudflare for an IPFS or IPNS gateway |
 
 ## Technical capabilities
